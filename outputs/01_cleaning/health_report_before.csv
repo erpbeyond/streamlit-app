@@ -1,0 +1,11 @@
+column,type,unique,missing,missing_pct,min,max,outliers_IQR,flag
+Patient_ID,object,20,0,0.0,,,,ID
+Hospital_Code,object,1,0,0.0,,,,constant
+Age,float64,15,5,25.0,29.0,72.0,0,
+BMI,float64,18,2,10.0,15.5,36.2,1,
+Heart_Rate,int64,20,0,0.0,70,97,0,
+Admitted_Days,int64,6,0,0.0,3,42,1,
+Blood_Type,object,4,3,15.0,,,,
+Discharge_Notes,object,2,18,90.0,,,,
+Followup_Call_Made,object,2,0,0.0,,,,
+Readmitted_30_Days,object,2,0,0.0,,,,

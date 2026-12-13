@@ -1,0 +1,8 @@
+column,type,unique,missing,missing_pct,min,max,outliers_IQR,flag
+Age,float64,15,0,0.0,29.0,72.0,0,
+BMI,float64,19,0,0.0,15.5,36.2,2,
+Heart_Rate,int64,20,0,0.0,70,97,0,
+Admitted_Days,float64,6,0,0.0,3.0,8.625,0,
+Blood_Type,object,4,0,0.0,,,,
+Readmitted_30_Days,object,2,0,0.0,,,,
+Age_Group,category,3,0,0.0,,,,

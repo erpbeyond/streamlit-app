@@ -1,0 +1,11 @@
+column,action,detail
+Patient_ID,drop,ID column
+Hospital_Code,drop,constant
+Discharge_Notes,drop,more than 50% missing
+Followup_Call_Made,drop,leakage (known after discharge)
+Age,range check,0 impossible value(s)
+Heart_Rate,range check,0 impossible value(s)
+Admitted_Days,cap,1 value(s) capped to -0.38 to 8.62
+Age,fill median,"5 gap(s), value 49.00"
+BMI,fill median,"2 gap(s), value 26.25"
+Blood_Type,fill mode,"3 gap(s), value O+"

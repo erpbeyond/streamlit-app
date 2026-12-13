@@ -1,0 +1,5 @@
+# Replace with the exact versions from Colab (see the helper cell) before deploying
+streamlit
+pandas
+numpy
+scikit-learn
